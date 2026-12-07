@@ -1,0 +1,7 @@
+[project]
+name = "TTAD project 2"
+version = "1.0.0"
+description = "MAD2 - TTAD Subject"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
